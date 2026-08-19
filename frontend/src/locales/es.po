@@ -79,7 +79,7 @@ msgstr "{0} organizadores"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:597
 msgid "{0} tickets"
-msgstr "{0} entradas"
+msgstr "{0} boletos"
 
 #: src/components/modals/EditTaxOrFeeModal/index.tsx:42
 msgid "{0} updated successfully"
@@ -202,7 +202,7 @@ msgstr "1 hora antes del evento"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:596
 msgid "1 ticket"
-msgstr "1 entrada"
+msgstr "1 boleto"
 
 #: src/components/common/EventCard/index.tsx:119
 msgid "1 ticket type"
@@ -1115,7 +1115,7 @@ msgstr "Estado del Asistente"
 #: src/components/common/EmailTemplateSettings/EmailTemplateSettingsBase.tsx:201
 #: src/components/modals/ManageAttendeeModal/index.tsx:172
 msgid "Attendee Ticket"
-msgstr "Entrada del asistente"
+msgstr "Boleto del asistente"
 
 #: src/components/forms/WebhookForm/index.tsx:109
 msgid "Attendee Updated"
@@ -1551,7 +1551,7 @@ msgstr "Revisa tu correo"
 #: src/components/routes/auth/Login/index.tsx:133
 #: src/components/routes/my-tickets/index.tsx:174
 msgid "Check your inbox! If tickets are associated with this email, you'll receive a link to view them."
-msgstr "¡Revisa tu bandeja de entrada! Si hay entradas asociadas a este correo, recibirás un enlace para verlas."
+msgstr "¡Revisa tu bandeja de entrada! Si hay boletos asociados a este correo, recibirás un enlace para verlos."
 
 #: src/components/forms/WebhookForm/index.tsx:121
 msgid "Check-in Created"
@@ -1834,11 +1834,11 @@ msgstr "Complete estos pasos para comenzar a vender entradas para su evento."
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:414
 msgid "Complete your order to secure your tickets. This offer is time-limited, so don't wait too long."
-msgstr "Completa tu pedido para asegurar tus entradas. Esta oferta tiene un tiempo limitado, así que no esperes demasiado."
+msgstr "Completa tu pedido para asegurar tus boletos. Esta oferta tiene un tiempo limitado, así que no esperes demasiado."
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:339
 msgid "Complete your payment to secure your tickets."
-msgstr "Completa tu pago para asegurar tus entradas."
+msgstr "Completa tu pago para asegurar tus boletos."
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:88
 msgid "Complete your profile to join the team."
@@ -3888,7 +3888,7 @@ msgstr "Error al verificar el correo"
 #: src/components/modals/EditTaxOrFeeModal/index.tsx:52
 #: src/components/modals/EditTaxOrFeeModal/index.tsx:59
 msgid "Fee"
-msgstr "Tarifa"
+msgstr "Comisión"
 
 #: src/components/routes/admin/Configurations/index.tsx:227
 msgid "Fee Currency"
@@ -3903,7 +3903,7 @@ msgstr "Gestión de comisiones"
 #: src/components/forms/ProductForm/index.tsx:409
 #: src/components/routes/organizer/Reports/RevenueSummaryReport/index.tsx:54
 msgid "Fees"
-msgstr "Honorarios"
+msgstr "Comisión pago en línea"
 
 #: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:291
 msgid "Fees are subject to change. You will be notified of any changes to your fee structure."
@@ -3996,7 +3996,7 @@ msgstr "Primer Nombre"
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:53
 #: src/components/routes/profile/ManageProfile/index.tsx:152
 msgid "First Name"
-msgstr "Primer Nombre"
+msgstr "Nombre"
 
 #: src/components/modals/JoinWaitlistModal/index.tsx:46
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:29
@@ -4142,7 +4142,7 @@ msgstr "Comenzar"
 
 #: src/components/layouts/EventHomepage/index.tsx:643
 msgid "Get Tickets"
-msgstr "Obtener Entradas"
+msgstr "Comprar boletos"
 
 #: src/components/routes/event/EventDashboard/index.tsx:169
 msgid "Get your event ready"
@@ -4223,7 +4223,7 @@ msgstr "hola@awesome-events.com"
 
 #: src/components/routes/my-tickets/index.tsx:238
 msgid "Here are all the tickets associated with your email address."
-msgstr "Aquí están todas las entradas asociadas a tu correo electrónico."
+msgstr "Aquí están todos los boletos asociados a tu correo electrónico."
 
 #: src/components/common/WidgetEditor/index.tsx:303
 msgid "Here is an example of how you can use the component in your application."
@@ -4744,7 +4744,7 @@ msgstr "Simplemente haga clic en el botón de abajo para reconectar su cuenta de
 
 #: src/components/routes/auth/Login/index.tsx:121
 msgid "Just looking for your tickets?"
-msgstr "¿Solo buscas tus entradas?"
+msgstr "¿Solo buscas tus boletos?"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:568
 msgid "Keep me updated on news and events from {0}"
@@ -4972,7 +4972,7 @@ msgstr "Cerrar sesión"
 
 #: src/components/routes/product-widget/OrderSummaryAndProducts/LinkExpiredMessage/index.tsx:37
 msgid "Look Up My Tickets"
-msgstr "Buscar mis entradas"
+msgstr "Buscar mis boletos"
 
 #: src/components/common/WidgetEditor/index.tsx:341
 msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam placerat elementum..."
@@ -5231,7 +5231,7 @@ msgstr "Mi perfil"
 
 #: src/components/routes/my-tickets/index.tsx:236
 msgid "My Tickets"
-msgstr "Mis Entradas"
+msgstr "Mis boletos"
 
 #: src/components/common/QuestionAndAnswerList/index.tsx:178
 msgid "N/A"
@@ -5568,7 +5568,7 @@ msgstr "No se han agregado impuestos ni tarifas."
 
 #: src/components/routes/my-tickets/index.tsx:220
 msgid "No Tickets Found"
-msgstr "No se encontraron entradas"
+msgstr "No se encontraron boletos"
 
 #: src/components/layouts/OrganizerHomepage/index.tsx:299
 msgid "No upcoming events"
@@ -5858,7 +5858,7 @@ msgstr "Orden"
 
 #: src/components/common/AttendeeTable/index.tsx:240
 msgid "Order & Ticket"
-msgstr "Pedido y Entrada"
+msgstr "Pedido y boleto"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:358
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:354
@@ -6429,7 +6429,7 @@ msgstr "Por pedido"
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:41
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:32
 msgid "Per ticket"
-msgstr "Por entrada"
+msgstr "Por boleto"
 
 #: src/components/forms/PromoCodeForm/index.tsx:81
 #: src/components/forms/TaxAndFeeForm/index.tsx:27
@@ -6717,7 +6717,7 @@ msgstr "Color de texto primario"
 
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:626
 msgid "Print All Tickets"
-msgstr "Imprimir todas las entradas"
+msgstr "Imprimir todos los boletos"
 
 #: src/components/routes/event/TicketDesigner/index.tsx:223
 msgid "Print Preview"
@@ -6725,7 +6725,7 @@ msgstr "Vista Previa de Impresión"
 
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:114
 msgid "Print Ticket"
-msgstr "Imprimir Entrada"
+msgstr "Imprimir boleto"
 
 #: src/components/layouts/Checkout/index.tsx:248
 #: src/components/routes/my-tickets/index.tsx:119
@@ -8170,7 +8170,7 @@ msgstr "Asunto:"
 #: src/components/common/InlineOrderSummary/index.tsx:132
 #: src/components/common/OrderSummary/index.tsx:41
 msgid "Subtotal"
-msgstr "Total parcial"
+msgstr "Subtotal"
 
 #: src/components/common/OrdersTable/index.tsx:102
 #: src/components/common/OrganizerWebhookTable/index.tsx:149
@@ -8485,7 +8485,7 @@ msgstr "Plantilla guardada exitosamente"
 #: src/components/layouts/EventHomepage/index.tsx:629
 #: src/components/layouts/OrganizerHomepage/index.tsx:348
 msgid "Terms of Service"
-msgstr "Términos del servicio"
+msgstr "Términos de servicio"
 
 #: src/components/common/ThemeColorControls/index.tsx:107
 msgid "Text may be hard to read"
@@ -8875,7 +8875,7 @@ msgstr "Entrada"
 
 #: src/components/common/CheckIn/AttendeeList.tsx:83
 msgid "Ticket Cancelled"
-msgstr "Entrada Cancelada"
+msgstr "Boleto cancelado"
 
 #: src/components/routes/event/TicketDesigner/index.tsx:111
 msgid "Ticket Design"
@@ -8895,7 +8895,7 @@ msgstr "El correo electrónico del ticket se ha reenviado al asistente."
 
 #: src/components/routes/product-widget/PrintProduct/index.tsx:42
 msgid "Ticket for"
-msgstr "Entrada para"
+msgstr "Boleto para"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:55
 msgid "Ticket holder's email"
@@ -8928,7 +8928,7 @@ msgstr "Nombre de la entrada"
 
 #: src/components/routes/product-widget/AttendeeProductAndInformation/index.tsx:22
 msgid "Ticket Not Found"
-msgstr "Entrada no encontrada"
+msgstr "Boleto no encontrado"
 
 #: src/components/routes/event/products.tsx:88
 msgid "Ticket or Product"
@@ -8940,7 +8940,7 @@ msgstr "Vista previa de entrada para"
 
 #: src/components/common/PlatformFeesSettings/index.tsx:52
 msgid "Ticket price"
-msgstr "Precio de la entrada"
+msgstr "Precio del boleto"
 
 #: src/components/common/Editor/Controls/InsertLiquidVariableControl.tsx:59
 msgid "Ticket Price"
@@ -8965,11 +8965,11 @@ msgstr "Venta de entradas"
 
 #: src/components/routes/my-tickets/index.tsx:85
 msgid "tickets"
-msgstr "entradas"
+msgstr "boletos"
 
 #: src/components/routes/my-tickets/index.tsx:84
 msgid "Tickets"
-msgstr "Entradas"
+msgstr "Boletos"
 
 #: src/components/layouts/Event/index.tsx:111
 #: src/components/routes/event/products.tsx:48
@@ -8982,11 +8982,11 @@ msgstr "Los tickets se ofrecen automáticamente a los clientes en lista de esper
 
 #: src/components/layouts/EventHomepage/index.tsx:176
 msgid "Tickets Available"
-msgstr "Entradas disponibles"
+msgstr "Boletos disponibles"
 
 #: src/components/routes/product-widget/PrintOrder/index.tsx:40
 msgid "Tickets for"
-msgstr "Entradas para"
+msgstr "Boletos para"
 
 #: src/components/routes/admin/Dashboard/index.tsx:140
 msgid "Tickets Sold"
@@ -9761,7 +9761,7 @@ msgstr "No pudimos encontrar el pedido que busca. El enlace puede haber expirado
 
 #: src/components/routes/product-widget/AttendeeProductAndInformation/index.tsx:23
 msgid "We couldn't find the ticket you're looking for. The link may have expired or the ticket details may have changed."
-msgstr "No pudimos encontrar la entrada que busca. El enlace puede haber expirado o los detalles de la entrada pueden haber cambiado."
+msgstr "No pudimos encontrar el boleto que buscas. El enlace puede haber expirado o los detalles del boleto pueden haber cambiado."
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:376
 msgid "We couldn't find this order. It may have been removed."
@@ -9810,7 +9810,7 @@ msgstr "Te notificaremos por correo electrónico si hay una plaza disponible par
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:428
 msgid "We'll send your tickets to this email"
-msgstr "Enviaremos tus entradas a este correo electrónico"
+msgstr "Enviaremos tus boletos a este correo electrónico"
 
 #: src/components/routes/account/ManageAccount/sections/PaymentSettings/VatSettings/VatSettingsForm.tsx:75
 msgid "We'll validate your VAT number in the background. If there are any issues, we'll let you know."
@@ -10408,7 +10408,7 @@ msgstr "Su pago se está procesando."
 
 #: src/components/common/InlineOrderSummary/index.tsx:217
 msgid "Your payment is protected with bank-level encryption"
-msgstr "Su pago está protegido con encriptación de nivel bancario"
+msgstr "Tu pago está protegido con encriptación de nivel bancario"
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:66
 msgid "Your payment was not successful, please try again."
@@ -10441,7 +10441,7 @@ msgstr "Tu billete para"
 
 #: src/components/routes/product-widget/CollectInformation/index.tsx:349
 msgid "Your tickets have been confirmed."
-msgstr "Tus entradas han sido confirmadas."
+msgstr "Tus boletos han sido confirmados."
 
 #: src/components/routes/account/ManageAccount/sections/PaymentSettings/VatSettings/VatSettingsForm.tsx:72
 msgid "Your VAT number is queued for validation"

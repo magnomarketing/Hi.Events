@@ -33,7 +33,11 @@ class SetUserLocaleMiddleware
             return;
         }
 
-        $this->setLocaleFromAcceptLanguage($request);
+        // Deliberately ignore the Accept-Language header: buyers for this
+        // deployment are Spanish speakers regardless of the language their
+        // browser reports, and the locale stored on the order decides which
+        // language their confirmation email is sent in. Falls through to
+        // config('app.locale').
     }
 
     protected function setLocaleFromCookie(Request $request): bool
