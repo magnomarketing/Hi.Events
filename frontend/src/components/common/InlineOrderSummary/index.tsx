@@ -135,37 +135,37 @@ export const InlineOrderSummary = ({
                             </span>
                         </div>
 
-                        <div className={classes.totalsRow}>
-                            <span className={classes.totalsLabelWithInfo}>
-                                <span>{t`Fees`}</span>
-                                {order.taxes_and_fees_rollup?.fees && order.taxes_and_fees_rollup.fees.length > 0 && (
-                                    <Popover position="top" withArrow shadow="sm" width={220}>
-                                        <Popover.Target>
-                                            <span className={classes.infoIcon}>
-                                                <IconInfoCircle size={14} />
-                                            </span>
-                                        </Popover.Target>
-                                        <Popover.Dropdown>
-                                            <div className={classes.breakdownList}>
-                                                {order.taxes_and_fees_rollup.fees.map((fee, index) => (
-                                                    <div key={index} className={classes.breakdownItem}>
-                                                        <span className={classes.breakdownName}>{fee.name}</span>
-                                                        <span className={classes.breakdownValue}>
-                                                            {formatCurrency(fee.value, order.currency)}
-                                                        </span>
-                                                    </div>
-                                                ))}
-                                            </div>
-                                        </Popover.Dropdown>
-                                    </Popover>
-                                )}
-                            </span>
-                            <span className={classNames(classes.totalsValue, {
-                                [classes.totalsValueFree]: totalFee === 0
-                            })}>
-                                {formatCurrency(totalFee, order.currency)}
-                            </span>
-                        </div>
+                        {totalFee > 0 && (
+                            <div className={classes.totalsRow}>
+                                <span className={classes.totalsLabelWithInfo}>
+                                    <span>{t`Fees`}</span>
+                                    {order.taxes_and_fees_rollup?.fees && order.taxes_and_fees_rollup.fees.length > 0 && (
+                                        <Popover position="top" withArrow shadow="sm" width={220}>
+                                            <Popover.Target>
+                                                <span className={classes.infoIcon}>
+                                                    <IconInfoCircle size={14} />
+                                                </span>
+                                            </Popover.Target>
+                                            <Popover.Dropdown>
+                                                <div className={classes.breakdownList}>
+                                                    {order.taxes_and_fees_rollup.fees.map((fee, index) => (
+                                                        <div key={index} className={classes.breakdownItem}>
+                                                            <span className={classes.breakdownName}>{fee.name}</span>
+                                                            <span className={classes.breakdownValue}>
+                                                                {formatCurrency(fee.value, order.currency)}
+                                                            </span>
+                                                        </div>
+                                                    ))}
+                                                </div>
+                                            </Popover.Dropdown>
+                                        </Popover>
+                                    )}
+                                </span>
+                                <span className={classes.totalsValue}>
+                                    {formatCurrency(totalFee, order.currency)}
+                                </span>
+                            </div>
+                        )}
 
                         {totalTax > 0 && (
                             <div className={classes.totalsRow}>

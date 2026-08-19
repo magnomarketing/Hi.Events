@@ -7535,7 +7535,7 @@ msgstr "Color de texto secundario"
 
 #: src/components/common/InlineOrderSummary/index.tsx:215
 msgid "Secure Checkout"
-msgstr "Pago Seguro"
+msgstr "Compra segura"
 
 #: src/components/common/FilterModal/index.tsx:162
 #: src/components/common/FilterModal/index.tsx:181
@@ -10408,7 +10408,7 @@ msgstr "Su pago se está procesando."
 
 #: src/components/common/InlineOrderSummary/index.tsx:217
 msgid "Your payment is protected with bank-level encryption"
-msgstr "Tu pago está protegido con encriptación de nivel bancario"
+msgstr "Tus datos viajan cifrados con seguridad de nivel bancario"
 
 #: src/components/forms/StripeCheckoutForm/index.tsx:66
 msgid "Your payment was not successful, please try again."
