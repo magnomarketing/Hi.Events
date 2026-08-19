@@ -17,6 +17,10 @@ export type SupportedLocales =
     | "pl"
     | "se";
 
+// Locale used when the visitor has no locale cookie and their browser language
+// is not one we support. Buyers for this deployment are Spanish speakers.
+export const defaultLocale = "es";
+
 export const availableLocales = ["en", "de", "fr", "it", "nl", "pt", "es", "zh-cn", "zh-hk", "pt-br", "vi", "tr", "hu", "pl", "se"];
 
 export const localeToFlagEmojiMap: Record<SupportedLocales, string> = {
@@ -71,15 +75,18 @@ export const getClientLocale = () => {
             return getSupportedLocale(storedLocale);
         }
 
-        return getSupportedLocale(window.navigator.language);
+        // Deliberately ignore navigator.language: buyers for this deployment are
+        // Spanish speakers regardless of the language their browser reports.
+        // Setting the "locale" cookie (via the language switcher) still wins.
+        return defaultLocale;
     }
 
-    return "en";
+    return defaultLocale;
 };
 
 export async function dynamicActivateLocale(locale: string) {
     try {
-        locale = availableLocales.includes(locale) ? locale : "en";
+        locale = availableLocales.includes(locale) ? locale : defaultLocale;
         const module = (await import(`./locales/${locale}.po`));
         i18n.load(locale, module.messages);
         i18n.activate(locale);
@@ -102,5 +109,5 @@ export const getSupportedLocale = (userLocale: string) => {
         return mainLocale;
     }
 
-    return "en";
+    return defaultLocale;
 };
