@@ -3982,7 +3982,7 @@ msgstr "Primer número de factura"
 #: src/components/routes/product-widget/CollectInformation/index.tsx:436
 #: src/components/routes/product-widget/CollectInformation/index.tsx:648
 msgid "First name"
-msgstr "Primer Nombre"
+msgstr "Nombre"
 
 #: src/components/common/QuestionsTable/index.tsx:251
 #: src/components/modals/EditUserModal/index.tsx:71
