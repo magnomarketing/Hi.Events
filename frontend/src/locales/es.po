@@ -5695,7 +5695,7 @@ msgstr "Nombre de oficina o lugar"
 #: src/components/common/OrdersTable/index.tsx:389
 #: src/components/routes/product-widget/Payment/index.tsx:131
 msgid "Offline"
-msgstr "Fuera de línea"
+msgstr "Transferencia bancaria"
 
 #: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:145
 msgid "Offline orders are not reflected in event statistics until the order is marked as paid."
