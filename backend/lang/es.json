@@ -299,6 +299,7 @@
     "You haven\\'t selected any products": "No has seleccionado ningún producto.",
     "The maximum number of products available for :products is :max": "El número máximo de productos disponibles para :products es :max.",
     "You must order at least :min products for :product": "Debes pedir al menos :min productos para :product.",
+    "Products for :product must be ordered in multiples of :step": "Los boletos de :product se compran de :step en :step.",
     "The product :product is sold out": "El producto :product está agotado.",
     "The maximum number of products available for :product is :max": "El número máximo de productos disponibles para :product es :max.",
     "Sorry, these products are sold out": "Lo sentimos, estos productos están agotados.",

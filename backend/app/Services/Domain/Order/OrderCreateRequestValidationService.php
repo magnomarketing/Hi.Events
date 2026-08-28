@@ -284,6 +284,23 @@ class OrderCreateRequestValidationService
                 ]),
             ]);
         }
+
+        # A configured minimum above 1 means the product is sold in fixed groups (a pair, a table),
+        # so the total has to be a whole number of those groups. The widget already steps in groups;
+        # this closes the same rule on the API, which would otherwise accept a hand-crafted request.
+        # Skipped when low stock forced $minPerOrder below the configured value above: in that case
+        # we deliberately allow an incomplete group so the last units can still be sold.
+        $configuredMinimum = (int)$product->getMinPerOrder();
+        if ($configuredMinimum > 1
+            && $minPerOrder === $configuredMinimum
+            && $totalQuantity % $configuredMinimum !== 0) {
+            throw ValidationException::withMessages([
+                "products.$productIndex" => __("Products for :product must be ordered in multiples of :step", [
+                    'step' => $configuredMinimum,
+                    'product' => $product->getTitle(),
+                ]),
+            ]);
+        }
     }
 
     private function validateProductEvent(EventDomainObject $event, int $productId, ProductDomainObject $product): void

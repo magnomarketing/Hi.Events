@@ -21,6 +21,23 @@ export const NumberSelector = ({formInstance, fieldName, min, max, sharedValues}
 
     const minValue = min || 0;
     const maxValue = max || 100;
+    // A product with a minimum above 1 is sold in fixed groups (a pair, a table, a team), so the
+    // selector has to move in those groups too. Hi.Events has no dedicated "step" field, and the
+    // minimum is the only thing that expresses the group size.
+    const step = minValue > 1 ? minValue : 1;
+
+    // Round a typed quantity down onto the nearest whole group. 0 stays 0 so the field can be
+    // cleared; anything below one full group becomes one group.
+    const snapToStep = (candidate: number): number => {
+        if (step <= 1) {
+            return candidate;
+        }
+        if (!candidate || candidate <= 0) {
+            return 0;
+        }
+        const snapped = Math.floor(Math.min(candidate, maxValue) / step) * step;
+        return Math.max(snapped, step);
+    };
 
     const [sharedVals] = useState<SharedValues>(sharedValues ?? new SharedValues(maxValue));
 
@@ -49,15 +66,17 @@ export const NumberSelector = ({formInstance, fieldName, min, max, sharedValues}
             setValue(sharedVals.changeValue(Math.min(adjustedMinimum, maxValue, sharedVals.quantityRemaining)))
         } else if (sharedVals.currentValue < minValue) {
             setValue(prevValue => prevValue + (sharedVals.changeValue(minValue - sharedVals.currentValue)))
-        } else if (value < maxValue) {
-            setValue(prevValue => prevValue + sharedVals.changeValue(1));
+        } else if (value + step <= maxValue) {
+            // Only ever add a whole group. Stopping short of an odd ceiling is deliberate: the API
+            // rejects a partial group, so offering one here would just fail at checkout.
+            setValue(prevValue => prevValue + sharedVals.changeValue(step));
         }
     };
 
     const decrement = () => {
         // Ensure decrement does not bring the current shared value between 0 and minValue
-        if (sharedVals.currentValue > minValue) {
-            setValue(prevValue => prevValue + sharedVals.changeValue(-1));
+        if (sharedVals.currentValue - step >= minValue) {
+            setValue(prevValue => prevValue + sharedVals.changeValue(-step));
         } else {
             sharedVals.changeValue(-value)
             setValue(0);
@@ -90,6 +109,7 @@ export const NumberSelector = ({formInstance, fieldName, min, max, sharedValues}
                 value={value}
                 hideControls
                 onChange={changeValue}
+                onBlur={() => changeValue(snapToStep(value))}
                 classNames={{input: classes.input}}
             />
 
@@ -120,10 +140,14 @@ export const NumberSelectorSelect = ({formInstance, fieldName, min, max, classNa
         }
     }, [value, formInstance, fieldName]);
 
-    let data = Array.from({length: maxValue - minValue + 1}, (_, i) => ({
-        label: String(minValue + i),
-        value: String(minValue + i),
-    }));
+    const step = minValue > 1 ? minValue : 1;
+
+    let data = Array.from({length: maxValue - minValue + 1}, (_, i) => minValue + i)
+        .filter((n) => step <= 1 || n % step === 0)
+        .map((n) => ({
+            label: String(n),
+            value: String(n),
+        }));
 
     if (minValue > 0) {
         data = [{label: '0', value: '0'}, ...data];
